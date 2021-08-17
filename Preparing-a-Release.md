@@ -4,10 +4,10 @@
 
 * Releases are cut from the master branch and tagged with MAJOR.MINOR.PATCH (note: the release tag determines the tag because we use versioneer, which obtains the release number from the git tag). We do from the master branch:
 
-1. git tag <major>.<minor>.<patch>
-1. python setup.py sdist bdist_wheel
-1. check with twine check dist/*
-1. twine upload dist/*
+  i. `git tag <major>.<minor>.<patch>`
+  ii. `python setup.py sdist bdist_wheel`
+  iii. check with `twine check dist/*`
+  iv. `twine upload dist/*`
 
 * Note: the tags need to be pushed to GitHub with git push --tags. (You can add text to the releases on GitHub.)
 
